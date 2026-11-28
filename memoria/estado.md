@@ -1,6 +1,6 @@
 # Estado actual de Delycia
 
-Última actualización: 2026-11-20.
+Última actualización: 2026-11-28.
 
 ## Negocio
 - Restaurante casual de comida casera artesanal. Av. San Pablo de Tarso esq. Las Hortensias (al lado del
@@ -64,6 +64,9 @@ pasa a la cuenta principal (si tenía saldo, también es caja del negocio).
   vs Fabio 13 Bs/kg (ya cortada, a crédito). Punto de equilibrio: arroba puesta en local ≤ 124,80 Bs (13 × 9,6).
 - Papa frita: ≈ 470 g por kg facturado (≈ 48 % pérdida al freír + ≈ 2 % faltante del proveedor). Referencia
   teórica era 37,5 % de merma. ⚠️ Confirmar con muestras más grandes.
+- **Gaseosas 500 ml (28/11, Yasser):** para una promo nos dan **10 % de descuento** en 500 ml y **20 % en Zero**
+  (⚠️ sin confirmar: entendido como descuento del proveedor, Embol, sobre el precio de compra). Último costo
+  500 ml: 27,90 ÷ 6 = 4,65 Bs (`gastos.csv` 19/11) → 4,19 Bs con −10 %, 3,72 Bs con −20 %. PVP 9 Bs.
 - En reportes viejos de Siesam, "SALCHIPAPA CLASICA" = salchipapa de pollo.
 
 ## Pendientes de dato (pedir a Yasser)
