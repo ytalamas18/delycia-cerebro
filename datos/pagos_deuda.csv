@@ -16,3 +16,4 @@ fecha,nro_compra,fecha_compra,proveedor,tipo,monto_bs,medio,nota
 2026-11-05,17,2026-11-05,Embol,contado,720.60,TRANSFER,
 2026-11-14,18,2026-11-14,(sin proveedor),contado,129.78,TRANSFER,
 2026-11-19,19,2026-11-19,Embol,contado,408.84,TRANSFER,
+2026-11-28,20,2026-11-28,Embol,contado,94.98,CASH,
