@@ -47,7 +47,8 @@ pasa a la cuenta principal (si tenía saldo, también es caja del negocio).
 - **Sistema propio (`delycia-pos`)**: 1–2 semanas de ventas registradas. Export diario 01:00 → `datos/`.
 - **Mejoras v2 del POS** (02/11, `main` 2548528): envío automático a cocina, retiros de efectivo, cuenta de origen y
   n° de comprobante en pagos, reporte "Pagos a proveedores" y **libro de caja y bancos** (reemplaza el cuaderno).
-  **Listo en código, falta desplegar** en la EC2. Detalle en `skills/sistema/SKILL.md` ([v2]).
+  **Listo en código, falta desplegar** en la EC2.
+- **Cuaderno de caja por día** (07/12): vista nueva en Caja y bancos, en la rama `claude/kind-mendel-0xfrlz` de delycia-pos; ⏳ falta fusionar a `main` y desplegar. Detalle en `skills/sistema/SKILL.md` ([v2]).
 - Gastos operativos (alquiler, luz, sueldos...) se registran en el POS como compras de la categoría
   "Gastos operativos" (`datos/gastos.csv`, tipo `gasto_operativo`). El préstamo NO va en el POS.
 - No hay registros previos de gastos ni costos fijos. Al 01/11 `gastos.csv` está vacío (no se registran compras).
