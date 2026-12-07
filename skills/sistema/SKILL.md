@@ -102,6 +102,9 @@ Usuarios → Roles. Nada se borra: usuarios, roles e ítems se **desactivan**.
 
 ## 5. Lo que el sistema NO hace (todavía)
 
+- **Celular:** el diseño se adapta (menú en varias filas, carrito debajo de la carta), pero al 07/12 la pantalla
+  **Vender** se desborda a lo ancho en celular (ver `estado.md`, pendiente 9). En tablet horizontal o PC va bien.
+
 - No hay módulo de gastos propio (se usa Compras). No registra préstamos del dueño (van en `memoria/deudas.md`).
 - No hay ficha de clientes (solo el nombre en el fiado). No hay tiempos de cocina en reportes.
 - [v2] Sin traspasos hacia Efectivo; el libro de caja y bancos solo lo ve Admin (darlo a Harumi: decidir).

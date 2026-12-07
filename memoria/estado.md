@@ -1,6 +1,6 @@
 # Estado actual de Delycia
 
-Última actualización: 2026-11-28.
+Última actualización: 2026-12-07.
 
 ## Negocio
 - Restaurante casual de comida casera artesanal. Av. San Pablo de Tarso esq. Las Hortensias (al lado del
@@ -84,6 +84,11 @@ pasa a la cuenta principal (si tenía saldo, también es caja del negocio).
 8. **Tiempo de preparación por plato** (minutos): no está en el archivo de costos ni en el export. Pedir a Dña. Ely
    cronometrar o pedir en delycia-pos un reporte de tiempos de cocina (el KDS guarda las horas). Para decidir qué
    platos sacar de la carta.
+
+9. **POS en celular** (probado 07/12 en `main` 40992b1, a 390 px): todas las pantallas caben salvo **Vender**: al
+   cargar la carta la página queda de ~1.026 px de ancho (la fila de categorías estira la grilla) y no se puede
+   achicar con los dedos (zoom bloqueado). Arreglo probado: en `pos-screen.tsx` agregar `grid-cols-[minmax(0,1fr)]`
+   a la grilla; queda un sobrante de 17 px en la fila Nueva/Guardar/Cobrar. Pedirlo en una sesión de delycia-pos.
 
 ## En espera (no considerar)
 - Cierre del 30/10: "cuentas pagadas de yaque −285, samuel −200 y michael −112" (cajón). Yasser lo revisa con
