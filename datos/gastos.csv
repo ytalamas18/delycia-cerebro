@@ -61,3 +61,4 @@ fecha,nro_compra,proveedor,concepto,categoria,tipo,cantidad,unidad,monto_bs,nota
 2026-12-02,21,(sin proveedor),Fanta Guaraná 500 ml,Bebidas,insumo,6.000,unidad,27.90,
 2026-12-02,21,(sin proveedor),Agua s/gas 500 ml,Bebidas,insumo,6.000,unidad,21.00,
 2026-12-02,21,(sin proveedor),Coca Cola 2 L,Bebidas,insumo,6.000,unidad,73.90,
+2026-12-07,22,Embol,Coca Cola 2 L,Bebidas,insumo,6.000,unidad,90.00,
