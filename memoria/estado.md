@@ -1,6 +1,6 @@
 # Estado actual de Delycia
 
-Última actualización: 2026-12-07.
+Última actualización: 2026-12-14.
 
 ## Negocio
 - Restaurante casual de comida casera artesanal. Av. San Pablo de Tarso esq. Las Hortensias (al lado del
@@ -90,6 +90,10 @@ pasa a la cuenta principal (si tenía saldo, también es caja del negocio).
    cargar la carta la página queda de ~1.026 px de ancho (la fila de categorías estira la grilla) y no se puede
    achicar con los dedos (zoom bloqueado). Arreglo probado: en `pos-screen.tsx` agregar `grid-cols-[minmax(0,1fr)]`
    a la grilla; queda un sobrante de 17 px en la fila Nueva/Guardar/Cobrar. Pedirlo en una sesión de delycia-pos.
+
+10. **Pedido empresa (14/12):** 350 sándwiches mila pollo (300 enteros + 50 partidos = 100 porciones niño con
+   ración de papas completa; caja + sticker 2,50 Bs c/u) con cocina en el evento. Falta: costos de logística
+   (personal, mobiliario, transporte, gas), fecha, datos del cliente, factura sí/no → enviar proforma.
 
 ## En espera (no considerar)
 - Cierre del 30/10: "cuentas pagadas de yaque −285, samuel −200 y michael −112" (cajón). Yasser lo revisa con
