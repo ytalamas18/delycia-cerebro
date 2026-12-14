@@ -93,7 +93,7 @@ pasa a la cuenta principal (si tenía saldo, también es caja del negocio).
    a la grilla; queda un sobrante de 17 px en la fila Nueva/Guardar/Cobrar. Pedirlo en una sesión de delycia-pos.
 
 10. **Pedido empresa (14/12):** 350 sándwiches mila pollo (300 enteros + 50 partidos = 100 porciones niño con
-   ración de papas completa; caja + sticker 2,50 Bs c/u) con cocina en el evento. Falta: costos de logística
+   ración de papas completa; caja + sticker 2,50 Bs para los 350, adultos y niños) con cocina en el evento. Falta: costos de logística
    (personal, mobiliario, transporte, gas), fecha, datos del cliente, factura sí/no → enviar proforma.
 
 ## En espera (no considerar)
