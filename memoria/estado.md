@@ -25,6 +25,7 @@
 | Agua (Saguapac) | factura 108,95 / 196,87 / 99,01 (ago/sep/oct); a pagar −80 = 28,95 / 116,87 / 19,01 | ⚠️ "−80" sin confirmar; ago–oct impagos |
 | Gas | pendiente | ❓ sin registros |
 | Sueldos mensuales (planilla) | pendiente | ❓ |
+| Pago por hora al personal | 12,80 Bs/h | ✅ dicho por Yasser 14/12 (6 h = 76,80 Bs) |
 | Precio plato del día | ≈ 38 Bs | ⚠️ confirmar con `datos/ventas_por_plato.csv` |
 | Deuda con terceros | ≈ 6.552,13 Bs | al 02/11 (Siesam 1.200 + comida 3.102 + luz 1.385,30 + agua 164,83 + barril 700); ver `deudas.md` |
 | Préstamo de Yasser al negocio | 4.806,83 Bs | pagos 28/10–02/11 (los 5.000 de antes quedan descartados); Sheet "Préstamo Yasser" |
