@@ -1,6 +1,6 @@
 # Google Drive — carpeta del agente
 
-Última actualización: 2026-11-03.
+Última actualización: 2026-12-14.
 
 **El agente solo usa la carpeta `Agente Delycia`** (ID `1YqyLESUm7jfF7GJg7MclB2o419669RW8`, en Mi unidad) y sus
 subcarpetas. Lo que esté fuera de ella no se lee, aunque el conector lo permita. Yasser pone ahí los archivos que
@@ -15,6 +15,7 @@ Archivos grandes salen largos: buscar la hoja o tabla que se necesita en vez de 
 
 | Archivo | Para qué | Modificado | ID |
 |---|---|---|---|
+| LOGO-DelyCia (fondo transparente).png | Logo oficial (PNG 1500×1500, transparente); también `LOGO DelyCia.ai` | 2026-12-14 | `1S8k8eucOpFVMH0h0YfG7OE7KXulijl-j` |
 | Costos Delycia.xlsx | Costos: tabla de insumos (precio real, +20 %, unidad de compra y de receta, precio por unidad), tabla de preparaciones (carne de hamburguesa, milanesas...) y productos | 2026-10-01 (subido el 02/11) | `1_vi322IUp-bl3UkMYjX2U2xGU2yZiNI0` |
 
 Notas de `Costos Delycia.xlsx` (revisado 03/11): el conector lo devuelve como texto plano de ~154 KB (se guarda a
