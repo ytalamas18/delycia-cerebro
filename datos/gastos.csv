@@ -3,8 +3,8 @@ fecha,nro_compra,proveedor,concepto,categoria,tipo,cantidad,unidad,monto_bs,nota
 2026-10-31,3,CRE,Luz local,Gastos operativos,gasto_operativo,1.000,unidad,431.00,"agosto, septiembre, octubre"
 2026-10-31,3,CRE,Luz local,Gastos operativos,gasto_operativo,1.000,unidad,462.30,"agosto, septiembre, octubre"
 2026-10-31,3,CRE,Luz local,Gastos operativos,gasto_operativo,1.000,unidad,492.00,"agosto, septiembre, octubre"
-2026-10-31,4,Saguapac,Agua local,Gastos operativos,gasto_operativo,1.000,unidad,28.95,"agosto, septiembre, octubre"
 2026-10-31,4,Saguapac,Agua local,Gastos operativos,gasto_operativo,1.000,unidad,116.87,"agosto, septiembre, octubre"
+2026-10-31,4,Saguapac,Agua local,Gastos operativos,gasto_operativo,1.000,unidad,28.95,"agosto, septiembre, octubre"
 2026-10-31,4,Saguapac,Agua local,Gastos operativos,gasto_operativo,1.000,unidad,19.01,"agosto, septiembre, octubre"
 2026-10-31,5,Enrique Cerveza,Barril cerveza,Insumos,insumo,1.000,litro,700.00,
 2026-10-31,6,Tigo,Internet local,Gastos operativos,gasto_operativo,1.000,unidad,195.00,"agosto, septiembre, octubre"
@@ -31,7 +31,7 @@ fecha,nro_compra,proveedor,concepto,categoria,tipo,cantidad,unidad,monto_bs,nota
 2026-11-03,16,(sin proveedor),queso mozzarella,Insumos,insumo,3.000,kg,210.00,
 2026-11-04,10,(sin proveedor),Transporte,Gastos operativos,gasto_operativo,1.000,unidad,13.00,DElivery queso
 2026-11-04,11,(sin proveedor),Pan hamburguesa,Insumos,insumo,6.000,unidad,8.50,
-2026-11-05,17,Embol,Coca Cola Zero 2 L,Bebidas,insumo,6.000,unidad,63.00,
+2026-11-05,17,Embol,Simba Durazno 2 L,Bebidas,insumo,6.000,unidad,62.40,
 2026-11-05,17,Embol,Coca Cola 300 ml,Bebidas,insumo,6.000,unidad,19.80,
 2026-11-05,17,Embol,Coca Cola Zero 300 ml,Bebidas,insumo,6.000,unidad,19.80,
 2026-11-05,17,Embol,Sprite 300 ml,Bebidas,insumo,6.000,unidad,19.80,
@@ -40,8 +40,8 @@ fecha,nro_compra,proveedor,concepto,categoria,tipo,cantidad,unidad,monto_bs,nota
 2026-11-05,17,Embol,Sprite 500 ml,Bebidas,insumo,6.000,unidad,27.90,
 2026-11-05,17,Embol,Fanta Guaraná 500 ml,Bebidas,insumo,6.000,unidad,27.90,
 2026-11-05,17,Embol,Coca Cola 2 L,Bebidas,insumo,12.000,unidad,147.96,
+2026-11-05,17,Embol,Coca Cola Zero 2 L,Bebidas,insumo,6.000,unidad,63.00,
 2026-11-05,17,Embol,Sprite 2 L,Bebidas,insumo,6.000,unidad,73.98,
-2026-11-05,17,Embol,Simba Durazno 2 L,Bebidas,insumo,6.000,unidad,62.40,
 2026-11-05,17,Embol,Simba Manzana 2 L,Bebidas,insumo,6.000,unidad,62.40,
 2026-11-05,17,Embol,Fanta Guaraná 2 L,Bebidas,insumo,6.000,unidad,73.98,
 2026-11-05,17,Embol,Fanta Papaya 2 L,Bebidas,insumo,6.000,unidad,73.98,
@@ -64,3 +64,6 @@ fecha,nro_compra,proveedor,concepto,categoria,tipo,cantidad,unidad,monto_bs,nota
 2026-12-07,22,Embol,Coca Cola 2 L,Bebidas,insumo,6.000,unidad,90.00,
 2026-12-11,23,Embol,Coca Cola 300 ml,Bebidas,insumo,6.000,unidad,23.00,
 2026-12-11,23,Embol,Coca Cola 500 ml,Bebidas,insumo,6.000,unidad,33.00,
+2026-12-16,24,Embol,Coca Cola 500 ml,Bebidas,insumo,6.000,unidad,27.90,
+2026-12-16,24,Embol,Coca Cola 2 L,Bebidas,insumo,12.000,unidad,147.96,
+2026-12-16,24,Embol,Coca Cola Zero 2 L,Bebidas,insumo,6.000,unidad,63.00,
