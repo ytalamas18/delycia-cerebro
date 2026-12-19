@@ -1,2 +1,2 @@
-export: 2026-12-18 01:00 (hora La Paz)
+export: 2026-12-19 15:00 (hora La Paz)
 pos: 6eafc57
