@@ -92,6 +92,6 @@ Al confirmar: registrar cada pago en la columna "Pagos" (fecha y monto) y en el 
 | Abarrotes (evento) | | 803,00 |
 | Queso | 6 × 65 | 390,00 |
 | 4 cuartos | | 110,00 |
-| 2 garrafas | ✅ pagadas con la cuenta de Delycia (Yasser 23/12) | 0,00 |
-| **Total** | | **3.014,60** |
+| 2 garrafas | | 64,00 |
+| **Total** | | **3.078,60** |
 Por cobrar: saldo YPFB 7.325 Bs (Nadia).
