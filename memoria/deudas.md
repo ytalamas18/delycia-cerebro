@@ -78,3 +78,20 @@ Siesam 1.200 (2 cuotas) + carne 1.073,83 + cerveza 700 + mozzarella ≈ 140.
 
 Al confirmar: registrar cada pago en la columna "Pagos" (fecha y monto) y en el POS como abono
 (medio **Transferencia** si el dinero no sale del cajón, para no descuadrar el cierre).
+
+## Evento YPFB 19/12 — por pagar (lista de Dña. Ely 22/12; actualizado 2026-12-23)
+| Acreedor | Detalle | Saldo (Bs) |
+|---|---|---:|
+| Yaque | 31 h × 12,80 = 396,80 + almuerzo 46 + taxis 48 + 52 | 542,80 |
+| Celina | 16 h × 12,80 | 204,80 |
+| Samuel | 9 h × 15 | 135,00 |
+| Edgar | taxi 7 h × 40 = 280 + aceite 108 | 388,00 |
+| Eli | artículos de limpieza | 110,00 |
+| Fabi | almuerzo | 100,00 |
+| Transporte de ida | (vuelta 231 ya pagada 19/12) | 231,00 |
+| Abarrotes (evento) | | 803,00 |
+| Queso | 6 × 65 | 390,00 |
+| 4 cuartos | | 110,00 |
+| 2 garrafas | | 64,00 |
+| **Total** | | **3.078,60** |
+Por cobrar: saldo YPFB 7.325 Bs (Nadia).
