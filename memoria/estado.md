@@ -1,6 +1,6 @@
 # Estado actual de Delycia
 
-Última actualización: 2026-12-14.
+Última actualización: 2026-12-28.
 
 ## Negocio
 - Restaurante casual de comida casera artesanal. Av. San Pablo de Tarso esq. Las Hortensias (al lado del
@@ -16,6 +16,7 @@
 | Dña. Ely | Cocina | |
 | Samuel | (rol: pendiente) | Sueldo adeudado pagado 30/10 (823,50) |
 | Yaque | (rol: pendiente) | Sueldo adeudado pagado 30/10 (683,33) |
+| Celina | Personal de cocina | Entró el 26/08/2026 (✅ dicho por Yasser 28/12). Sueldo 3.500 Bs/mes según certificado de trabajo del 28/12; ⚠️ sin confirmar: antes se anotó 12,80 Bs/h |
 
 ## Números clave
 | Dato | Valor | Estado |
